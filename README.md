@@ -27,6 +27,7 @@
 
 | Project · Projeto | What it does · O que faz |
 | --- | --- |
+| 🎀 [CyberDiary](https://github.com/Scarlletti/CyberDiary) | Personal cybersecurity journal with lab write-ups and mitigation notes · Diário de cibersegurança com write-ups e recomendações de segurança. |
 | 🌸 [Decoder](https://github.com/Scarlletti/Decoder) | Python CLI for automatic, recursive decoding in CTFs · Ferramenta de decodificação automática e recursiva para CTFs. |
 | 🪷 [Cybersecurity Bootcamp](https://github.com/Scarlletti/Bootcamp-Santander-Cibersecurity) | Authentication security lab with evidence and mitigation recommendations · Laboratório de segurança de autenticação com evidências e mitigações. |
 
