@@ -12,17 +12,14 @@
 
 ### ⋆｡˚ ◌ About me · Sobre mim ◌ ˚｡⋆
 
-╰──➤ Hello! I'm Scarlletti, a 23-year-old junior software developer. I love building cute, functional applications, and I'm now exploring the world of cybersecurity through CTF challenges and hands-on labs.
+*╰──➤ Hello! I'm Scarlletti, a 23-year-old junior ethical hacker. I'm currently exploring the world of cybersecurity through CTF challenges and hands-on labs.*
 
-╰──➤ Currently looking for opportunities in security, where
-my dev background helps me read code the way an attacker would.
+*╰──➤ Looking for opportunities in cybersecurity.*
 
-*╰──➤ Oi! Eu sou a Scarlletti, tenho 23 anos e sou uma desenvolvedora de software júnior. Amo criar aplicações fofas e
-funcionais — e agora levo essa curiosidade para a cibersegurança, aprendendo
+*╰──➤ Oi! Eu sou a Scarlletti, tenho 23 anos e sou uma hacker ética júnior. Estou atualmente aprendendo
 com CTFs e laboratórios práticos.*
 
-*╰──➤ Em busca de oportunidades em segurança, onde minha
-base em dev me ajuda a enxergar o código como um atacante enxergaria.*
+*╰──➤ Em busca de oportunidades em cibersegurança.*
 
 Follow my journey and check out my projects below. ♥
 
@@ -38,7 +35,7 @@ Follow my journey and check out my projects below. ♥
 
 **🛠️ Back-end**
 
-<img src="https://skillicons.dev/icons?i=python,c,cs,nodejs,express" />
+<img src="https://skillicons.dev/icons?i=python,c,nodejs,express" />
 
 **🗄️ Database**
 
